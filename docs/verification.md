@@ -42,12 +42,12 @@ The three-vote band begins at 15:19 UTC. Its width is 0.036. Mirroring every pri
 
 ## Package and test scope
 
-The study targets Java 25 class-file version 69. The release build used Homebrew OpenJDK 26.0.2.1 with `--release 25` on macOS and the installed MotiveWave SDK. The desktop target is MotiveWave 7.1.7. The import JAR contains only this study’s compiled classes. Its SHA-256 is `026f899b0f3196c519ba5981b1c1eb9c8069d9ade06f16dfd5a05851e7b5f3f0`.
+The study targets Java 25 class-file version 69. The release build used Homebrew OpenJDK 26.0.2.1 with `--release 25` on macOS and the installed MotiveWave SDK. The desktop target is MotiveWave 7.1.7. The import JAR contains only this study’s compiled classes. The current `qseworks` build has SHA-256 `7a81db0ae6b61787dbb0c0b0de5d03542d58612cb70e15dbbb6ebb9e40336f36`. The v1.0.0 release has SHA-256 `026f899b0f3196c519ba5981b1c1eb9c8069d9ade06f16dfd5a05851e7b5f3f0`.
 
-- `./build.sh` compiles with all lint warnings enabled and treated as errors. It loads the class carrying the SDK study header from the newly packaged JAR, invokes the public constructor and initialization method, checks its settings descriptors and verifies the Java target.
+- `./build.sh` compiles with all lint warnings enabled and treated as errors. It loads the class carrying the SDK study header from the newly packaged JAR, invokes the public constructor and initialization method, checks the `qseworks` menu name and settings descriptors and verifies the Java target.
 - The headless harness uses the SDK’s figure list, settings descriptors, SettingsBase JSON serialization, callback methods and Java2D drawing. It supplies fictional chart data, a settings owner and a redraw counter. The test process uses an isolated user home under `build/`. JavaFX native-access and legacy time-zone warnings may appear from the host libraries.
 - The suite passed 7,571 assertions including the arithmetic, 675 spacing/minimum/width combinations and their reversed input orders, mouse and menu paths, distinct votes, bar availability, replay clock, rewind, time and value translations, rendered line pixels, label access, zoom, series isolation and reset. The two PNGs are synthetic drawings from the packaged figure.
-- MotiveWave’s running desktop registry recognized the JAR as a price overlay under QSE Works. A tester reported successful use. The automated suite exercises simulated chart services. It does not verify native pointer handling, live replay timing, theme rendering or persistence across workspace restarts. No trading performance has been evaluated. No broker, account, trading API, automatic wave detection or order action is involved.
+- Before the menu change, MotiveWave’s desktop registry recognized the JAR as a price overlay under QSE Works. A tester reported successful use. The automated suite exercises simulated chart services. It does not verify native pointer handling, live replay timing, theme rendering or persistence across workspace restarts. No trading performance has been evaluated. No broker, account, trading API, automatic wave detection or order action is involved.
 
 ## SDK references
 

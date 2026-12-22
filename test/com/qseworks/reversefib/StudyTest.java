@@ -142,7 +142,7 @@ public final class StudyTest {
         entryCount++;
         var study = (ReverseFibonacciClusters)type.getConstructor().newInstance();
         var header = study.getHeader();
-        check(header.name().equals("Reverse Fibonacci Clusters") && header.menu().equals("QSE Works"), "study identity");
+        check(header.name().equals("Reverse Fibonacci Clusters") && header.menu().equals("qseworks"), "study identity");
         check(header.overlay() && !header.signals() && !header.strategy(), "no strategy or signals");
         study.initialize(null);
         var sd = study.getSettingsDescriptor();

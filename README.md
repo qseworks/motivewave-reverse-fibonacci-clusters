@@ -10,14 +10,14 @@ A MotiveWave overlay for measuring completed corrections and finding prices wher
 
 ## Install and add the study
 
-1. Download [ReverseFibonacciClusters.jar](https://github.com/qseworks/motivewave-reverse-fibonacci-clusters/releases/download/v1.0.0/ReverseFibonacciClusters.jar). Use a MotiveWave installation that supports Java 25 studies. GitHub’s source archives are for building and testing.
+1. [Build the current JAR](#build-and-check) for the **qseworks** menu or download the earlier [ReverseFibonacciClusters.jar](https://github.com/qseworks/motivewave-reverse-fibonacci-clusters/releases/download/v1.0.0/ReverseFibonacciClusters.jar). Use a MotiveWave installation that supports Java 25 studies. GitHub’s source archives are for building and testing.
 2. Choose **Study → All Studies → Import** and select the JAR. See [MotiveWave’s custom study instructions](https://docs.motivewave.com/knowledge-base/study/add-a-custom-study).
-3. On a chart with ordinary time bars, choose **Study → QSE Works → Reverse Fibonacci Clusters**, then confirm the study dialog. You can also search by name under **All Studies**.
+3. On a chart with ordinary time bars, choose **Study → qseworks → Reverse Fibonacci Clusters** for the current build. The v1.0.0 release uses **Study → QSE Works**. You can also search by name under **All Studies**.
 4. Find **+ S1** at the lower left of the price chart. You should see the controls immediately. Price levels appear after you mark the first pair. A cluster needs at least two distinct pairs by default.
 
 Start with a linear price axis and room on the right for labels. The overlay leaves the chart scale alone. Zoom out vertically if the panel reports off-scale levels.
 
-The v1.0.0 JAR’s SHA-256 is `026f899b0f3196c519ba5981b1c1eb9c8069d9ade06f16dfd5a05851e7b5f3f0`. This study has no account connection, trading actions, signals or alerts.
+The current `qseworks` build has SHA-256 `7a81db0ae6b61787dbb0c0b0de5d03542d58612cb70e15dbbb6ebb9e40336f36`. The v1.0.0 JAR’s SHA-256 is `026f899b0f3196c519ba5981b1c1eb9c8069d9ade06f16dfd5a05851e7b5f3f0`. This study has no account connection, trading actions, signals or alerts.
 
 ## Five-minute chart check
 

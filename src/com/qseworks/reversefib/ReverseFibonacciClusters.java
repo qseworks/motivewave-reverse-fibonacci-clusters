@@ -21,7 +21,7 @@ import java.util.List;
 import static com.qseworks.reversefib.ChartModel.*;
 import static com.qseworks.reversefib.Projections.*;
 
-@StudyHeader(namespace="com.qseworks", id="REVERSE_FIBONACCI_CLUSTERS", menu="QSE Works",
+@StudyHeader(namespace="com.qseworks", id="REVERSE_FIBONACCI_CLUSTERS", menu="qseworks",
     name="Reverse Fibonacci Clusters", label="Reverse Fib",
     desc="Mark each completed correction from start to end. The study projects in the opposite direction.",
     overlay=true, strategy=false, signals=false, supportsBarUpdates=false)
